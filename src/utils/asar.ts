@@ -1,4 +1,4 @@
-import asar from '@electron/asar';
+import { extractFile } from '@electron/asar';
 import { toReadableStream } from './buffer';
 import path from 'path';
 import { stat } from './promisified-functions';
@@ -74,7 +74,7 @@ export default class Asar {
     }
 
     extractFileToReadStream (archive: string, fileName: string): Readable {
-        const extractedFile = asar.extractFile(archive, fileName);
+        const extractedFile = extractFile(archive, fileName);
 
         return toReadableStream(extractedFile);
     }

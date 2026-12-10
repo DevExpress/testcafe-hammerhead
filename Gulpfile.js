@@ -1,4 +1,3 @@
-const del                   = require('del');
 const eslint                = require('gulp-eslint-new');
 const fs                    = require('fs');
 const { Transform }         = require('stream');
@@ -25,7 +24,7 @@ let DEV_MODE = false;
 
 // Build
 gulp.task('clean-lib', () => {
-    return del(['./lib']);
+    return fs.promises.rm('./lib', { recursive: true, force: true });
 });
 
 gulp.step('client-scripts-bundle', () => {
