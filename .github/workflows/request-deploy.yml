@@ -19,7 +19,7 @@ jobs:
   authenticate:
     runs-on: ubuntu-latest
     environment: authentication
-    if: ${{ github.event_name == 'pull_request_target' && github.event.pull_request.author_association == 'NONE' }} 
+    if: ${{ github.event_name == 'pull_request_target' && !contains(fromJSON('["OWNER", "MEMBER", "COLLABORATOR"]'), github.event.pull_request.author_association) }} 
 
     steps:
       - name: Check permissions
