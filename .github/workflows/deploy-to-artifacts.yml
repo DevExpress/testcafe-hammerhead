@@ -15,6 +15,9 @@ on:
 jobs:    
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      statuses: write
     outputs:
       sha: ${{steps.prep.outputs.sha}} 
     steps:
@@ -55,6 +58,9 @@ jobs:
   changes:
     # TODO: currently cannot generate a list of changes after rebase
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      statuses: write
     steps:
       - uses: DevExpress/testcafe-build-system/actions/set-status@main
         with:
@@ -77,6 +83,7 @@ jobs:
     permissions:
       contents: read
       actions: write
+      statuses: write
     steps:  
       - uses: actions/download-artifact@v4
         with:
