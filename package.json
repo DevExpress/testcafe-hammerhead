@@ -98,16 +98,7 @@
     "test": "gulp travis"
   },
   "overrides": {
-    "mocha": {
-      "glob": "^15.0.3",
-      "minimatch": "^11.0.12"
-    },
-    "js-beautify": {
-      "glob": "^15.0.3",
-      "minimatch": "^11.0.12"
-    },
-    "editorconfig": {
-      "minimatch": "^11.0.12"
-    }
+    "glob@>=10.0.0 <14.0.0": "^15.0.3",
+    "minimatch@>=9.0.0 <11.0.0": "^11.0.12"
   }
 }
