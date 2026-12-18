@@ -1,11 +1,15 @@
+const CHROMIUM_ARGS = ['--disable-features=DeprecateUnload,DeprecateUnloadByBucket'];
+
 const CLIENT_TESTS_BROWSERS = [
     {
-        platform:    'Windows 10',
-        browserName: 'MicrosoftEdge',
+        platform:         'Windows 10',
+        browserName:      'MicrosoftEdge',
+        'ms:edgeOptions': { args: CHROMIUM_ARGS },
     },
     {
-        platform:    'Windows 10',
-        browserName: 'chrome',
+        platform:             'Windows 10',
+        browserName:          'chrome',
+        'goog:chromeOptions': { args: CHROMIUM_ARGS },
     },
     {
         platform:    'Windows 10',
