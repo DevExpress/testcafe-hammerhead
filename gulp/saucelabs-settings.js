@@ -1,15 +1,23 @@
 const CHROMIUM_ARGS = ['--disable-features=DeprecateUnload,DeprecateUnloadByBucket'];
 
+// NOTE: qunit-harness 1.5.2 (webdriver 7) rejects vendor keys, such as 'goog:chromeOptions',
+// next to the legacy keys it adds itself (name, build, tunnelIdentifier), so the keys without a prefix are used
 const CLIENT_TESTS_BROWSERS = [
     {
-        platform:         'Windows 10',
-        browserName:      'MicrosoftEdge',
-        'ms:edgeOptions': { args: CHROMIUM_ARGS },
+        platform:    'Windows 10',
+        browserName: 'MicrosoftEdge',
+        edgeOptions: { args: CHROMIUM_ARGS },
+    },
+    // NOTE: a temporary entry to check whether the 'chromeOptions' key works in Edge
+    {
+        platform:      'Windows 11',
+        browserName:   'MicrosoftEdge',
+        chromeOptions: { args: CHROMIUM_ARGS },
     },
     {
-        platform:             'Windows 10',
-        browserName:          'chrome',
-        'goog:chromeOptions': { args: CHROMIUM_ARGS },
+        platform:      'Windows 10',
+        browserName:   'chrome',
+        chromeOptions: { args: CHROMIUM_ARGS },
     },
     {
         platform:    'Windows 10',
