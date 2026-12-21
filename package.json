@@ -42,7 +42,7 @@
     "ws": "^7.4.6"
   },
   "devDependencies": {
-    "@devexpress/gulp-qunit-harness": "^1.1.0",
+    "@devexpress/gulp-qunit-harness": "file:vendor/devexpress-gulp-qunit-harness-1.1.0-dev1.tgz",
     "@devexpress/qunit-harness": "file:vendor/devexpress-qunit-harness-1.5.2-dev2.tgz",
     "@eslint/compat": "^2.0.3",
     "@rollup/plugin-commonjs": "^17.1.0",
