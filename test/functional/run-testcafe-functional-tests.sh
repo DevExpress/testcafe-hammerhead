@@ -4,7 +4,8 @@ mkdir ../testcafe
 cd ../testcafe
 git clone https://github.com/DevExpress/testcafe .
 
-npm install testcafe-hammerhead ../testcafe-hammerhead --save
-npm i --loglevel error
+npm ci --loglevel error
+rm -rf node_modules/testcafe-hammerhead
+ln -s ../../testcafe-hammerhead node_modules/testcafe-hammerhead
 
 npm test
