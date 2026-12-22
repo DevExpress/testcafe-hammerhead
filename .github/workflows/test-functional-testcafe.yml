@@ -14,7 +14,7 @@ on:
       testcafe-gulp-task:
         required: true
         type: string
-      node-version:
+      node_version:
         required: false
         type: number
         default: 22
@@ -87,7 +87,7 @@ jobs:
 
       - uses: actions/setup-node@v3
         with:
-          node-version: ${{ inputs.node-version }}
+          node-version: ${{ inputs.node_version }}
 
       - uses: DevExpress/testcafe-build-system/actions/read-artifacts@main
         with:
