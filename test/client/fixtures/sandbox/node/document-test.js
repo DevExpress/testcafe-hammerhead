@@ -42,7 +42,7 @@ asyncTest('document.write for iframe with empty url', function () {
     check();
 
     $iframe.ready(check);
-    $iframe.load(function () {
+    $iframe.on('load', function () {
         check();
 
         var id = setInterval(function () {
