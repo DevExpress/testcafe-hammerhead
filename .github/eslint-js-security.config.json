@@ -1,0 +1,7 @@
+{
+    "ignores": [
+        "src/client/sandbox/event/message.ts",
+        "test/client/**",
+        "test/server/data/**"
+    ]
+}
